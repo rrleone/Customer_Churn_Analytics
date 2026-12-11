@@ -22,6 +22,8 @@ O **Customer Churn Analytics** é um projeto de análise de dados desenvolvido c
 
 O projeto reúne preparação e qualidade dos dados, análise exploratória, engenharia de atributos, modelagem, avaliação e visualização de indicadores em dashboards desenvolvidos no Power BI.
 
+> Os projetos utilizam dados públicos ou fictícios, adotados para fins de demonstração. Os números apresentados refletem essas bases e não representam resultados de nenhuma empresa em que atuei.
+
 ## Dashboards
 
 ### 01 · Executive Overview
@@ -87,6 +89,8 @@ O fluxo de trabalho está documentado em seis notebooks:
 
 **Fluxo:** Dados → Qualidade → Análise Exploratória → Engenharia de Atributos → Modelagem → Avaliação → Insights.
 
+**Modelagem:** modelos de classificação para prever o churn, com destaque para a regressão logística, que alcançou **ROC-AUC de 0,84**.
+
 ## Principais perspectivas analisadas
 
 - **Contrato:** comparação da incidência de churn entre contratos mensais, anuais e bienais.
@@ -102,8 +106,7 @@ As relações observadas são associações descritivas e não demonstram, por s
 | Tecnologia | Aplicação no projeto |
 |---|---|
 | Python | Preparação, exploração e análise dos dados |
-| Pandas e NumPy | Manipulação e processamento |
-| Jupyter Notebook | Desenvolvimento e documentação das análises |
+| Pandas e NumPy | Manipulação e processamento || Jupyter Notebook | Desenvolvimento e documentação das análises |
 | Power BI | Modelagem analítica e dashboards |
 | DAX | Medidas e indicadores |
 | GitHub | Versionamento e documentação do projeto |
@@ -138,11 +141,12 @@ Customer_Churn_Analytics/
 ## Autor
 
 **Renato Leone**  
-Analista de Dados | Business Intelligence
+Analista de Dados e BI · IA aplicada a dados
 
+- **Portfólio:** [renatoleone.com.br](https://www.renatoleone.com.br) · [todos os projetos](https://www.renatoleone.com.br/projetos)
+- **LinkedIn:** [linkedin.com/in/rrleone](https://www.linkedin.com/in/rrleone)
 - **GitHub:** [github.com/rrleone](https://github.com/rrleone)
-- **Portfólio:** [Renato Leone — Data Analytics & BI](https://sites.google.com/view/renatoleone/)
-- **Repositório:** [Customer_Churn_Analytics](https://github.com/rrleone/Customer_Churn_Analytics)
+- **E-mail:** [rleone@renatoleone.com.br](mailto:rleone@renatoleone.com.br)
 
 ## Referências
 
@@ -165,6 +169,6 @@ Analista de Dados | Business Intelligence
 **CUSTOMER CHURN ANALYTICS**  
 *Dados · Qualidade · Análise · Insights · Decisões*
 
-**RENATO LEONE | DATA ANALYTICS & BUSINESS INTELLIGENCE**
+**RENATO LEONE | ANALISTA DE DADOS E BI · IA APLICADA A DADOS**
 
 </div>
